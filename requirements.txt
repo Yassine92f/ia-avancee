@@ -1,0 +1,10 @@
+tensorflow
+keras
+scikit-learn
+xgboost
+umap-learn
+opencv-contrib-python
+datasets
+numpy
+pandas
+matplotlib
